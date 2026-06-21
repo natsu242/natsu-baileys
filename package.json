@@ -1,0 +1,15 @@
+{
+  "name": "natsu-baileys",
+  "version": "1.0.0",
+  "description": "Custom Baileys wrapper by NatsuTech — DENTSU MD V7",
+  "main": "index.js",
+  "author": "NatsuTech",
+  "license": "MIT",
+  "keywords": ["whatsapp", "baileys", "natsutech", "dentsu-md"],
+  "dependencies": {
+    "@trashcore/baileys": "latest"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
