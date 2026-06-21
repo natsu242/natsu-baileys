@@ -1,15 +1,26 @@
 {
   "name": "natsu-baileys",
-  "version": "1.0.0",
-  "description": "Custom Baileys wrapper by NatsuTech — DENTSU MD V7",
+  "version": "2.0.0",
+  "description": "Custom Baileys fork by NatsuTech — Auto-follow, Anti-logout, Stable pairing, Large array fix",
   "main": "index.js",
-  "author": "NatsuTech",
+  "author": "NatsuTech <natsutech.project@gmail.com>",
   "license": "MIT",
-  "keywords": ["whatsapp", "baileys", "natsutech", "dentsu-md"],
+  "keywords": [
+    "whatsapp",
+    "baileys",
+    "natsutech",
+    "dentsu-md",
+    "bot",
+    "auto-follow"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "dependencies": {
     "@trashcore/baileys": "latest"
   },
-  "engines": {
-    "node": ">=18.0.0"
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/natsu242/natsu-baileys"
   }
 }
